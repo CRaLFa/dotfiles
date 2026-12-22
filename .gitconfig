@@ -53,3 +53,5 @@
 	path = ~/repo/work/.gitconfig
 [include]
 	path = ~/.gitconfig.local
+[push]
+	autoSetupRemote = true
